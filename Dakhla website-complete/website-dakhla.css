@@ -1,0 +1,106 @@
+body{
+    background: lightyellow;
+    margin: 0;
+}
+header{
+    background: rgb(18, 106, 161);
+    padding: 4%;
+    margin-bottom: 50px;
+}
+
+h1{
+    color: azure;
+    text-align: center;
+    font-size: 250%;
+
+}
+
+.p1{
+    color: azure;
+    text-align: center;
+    font-size: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+h2{
+    color: rgb(18, 106, 161);
+    text-decoration: underline;
+    margin-left: 50px;
+}
+
+.p2{
+    margin-left: 50px;
+}
+
+.diff{
+    color: red;
+}
+
+img{
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    margin-bottom: 50px;
+}
+
+.box {
+    border: 0px solid;
+    padding: 15px;
+    width: 80%;
+    margin: 20px auto;
+    background-color: lightgoldenrodyellow;
+    margin-bottom: 50px;
+    
+}
+
+
+.title2{
+    color: rgb(18, 106, 161);
+    text-decoration: underline;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+nav ul {
+    list-style-type: disc;
+    margin-left: 50px;      
+    font-size: 18px;
+}
+
+.box2 {
+    border: 0px solid;
+    padding: 15px;
+    width: 80%;
+    margin: 20px auto;
+    background: linear-gradient(to bottom,lightblue,lightyellow);
+    margin-bottom: 80px;
+    
+}
+
+.title3{
+    text-align: center;
+}
+
+.p3{
+    text-align: center;
+    line-height: 4ex;
+}
+
+footer{
+    background: rgb(18, 106, 161);
+    padding: 4%;
+}
+
+.p4{
+    color: azure;
+    text-align: center;
+    line-height: 4ex;
+}
+
+.p5{
+    color: azure;
+    text-align: center;
+    font-size: small;
+}
